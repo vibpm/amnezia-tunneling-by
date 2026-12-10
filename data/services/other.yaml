@@ -1,0 +1,37 @@
+- id: belzhkh
+  name: ЖКХ / Расчётные книжки
+  category: other
+  priority: medium
+  domains:
+    - belzhkh.by
+
+- id: belmarket
+  name: Белмаркет
+  category: other
+  priority: low
+  domains:
+    - belmarket.by
+
+- id: tutby-archive
+  name: TUT.BY (архив / редиректы)
+  category: other
+  priority: low
+  pin_cdn_ips: false
+  domains:
+    - tut.by
+
+- id: yandex-by
+  name: Яндекс Беларусь
+  category: other
+  priority: low
+  pin_cdn_ips: false
+  domains:
+    - yandex.by
+
+- id: google-by
+  name: Google Беларусь
+  category: other
+  priority: low
+  pin_cdn_ips: false
+  domains:
+    - google.by

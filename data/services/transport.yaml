@@ -1,0 +1,64 @@
+- id: rw
+  name: Белорусская железная дорога
+  category: transport
+  priority: high
+  domains:
+    - rw.by
+    - pass.rw.by
+
+- id: belavia
+  name: Белавиа
+  category: transport
+  priority: high
+  domains:
+    - belavia.by
+
+- id: minsktrans
+  name: Минсктранс
+  category: transport
+  priority: high
+  domains:
+    - minsktrans.by
+
+- id: ticketpro
+  name: Ticketpro
+  category: transport
+  priority: medium
+  domains:
+    - ticketpro.by
+
+- id: kvitki
+  name: Квитки
+  category: transport
+  priority: medium
+  domains:
+    - kvitki.by
+
+- id: relax
+  name: Relax.by
+  category: transport
+  priority: medium
+  domains:
+    - relax.by
+
+- id: emergency-103
+  name: 103.by
+  category: transport
+  priority: medium
+  domains:
+    - 103.by
+
+- id: tabletka
+  name: Tabletka.by
+  category: transport
+  priority: high
+  domains:
+    - tabletka.by
+
+- id: gismeteo
+  name: Gismeteo
+  category: transport
+  priority: medium
+  pin_cdn_ips: false
+  domains:
+    - gismeteo.by

@@ -1,0 +1,63 @@
+- id: gov-by
+  name: Портал органов госвласти
+  category: gov
+  priority: high
+  domains:
+    - gov.by
+    - portal.gov.by
+
+- id: nalog
+  name: Министерство по налогам и сборам
+  category: gov
+  priority: high
+  domains:
+    - nalog.gov.by
+
+- id: pravo
+  name: Национальный правовой портал
+  category: gov
+  priority: high
+  domains:
+    - pravo.by
+
+- id: raschet
+  name: ЕРИП / Расчёт
+  category: gov
+  priority: high
+  domains:
+    - raschet.by
+
+- id: belpost
+  name: Белпочта
+  category: gov
+  priority: high
+  domains:
+    - belpost.by
+
+- id: customs
+  name: Государственный таможенный комитет
+  category: gov
+  priority: high
+  domains:
+    - customs.gov.by
+
+- id: mvd
+  name: МВД Республики Беларусь
+  category: gov
+  priority: medium
+  domains:
+    - mvd.gov.by
+
+- id: edu-by
+  name: Образовательный портал
+  category: gov
+  priority: medium
+  domains:
+    - edu.by
+
+- id: president
+  name: Президент Республики Беларусь
+  category: gov
+  priority: medium
+  domains:
+    - president.gov.by

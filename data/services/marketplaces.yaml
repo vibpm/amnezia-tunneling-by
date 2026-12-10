@@ -1,0 +1,116 @@
+- id: onliner
+  name: Onliner
+  category: marketplaces
+  priority: high
+  pin_cdn_ips: false
+  domains:
+    - onliner.by
+
+- id: kufar
+  name: Куфар
+  category: marketplaces
+  priority: high
+  pin_cdn_ips: false
+  domains:
+    - kufar.by
+
+- id: 21vek
+  name: 21vek.by
+  category: marketplaces
+  priority: high
+  domains:
+    - 21vek.by
+
+- id: wildberries
+  name: Wildberries
+  category: marketplaces
+  priority: high
+  pin_cdn_ips: false
+  domains:
+    - wildberries.by
+
+- id: ozon
+  name: Ozon
+  category: marketplaces
+  priority: high
+  pin_cdn_ips: false
+  domains:
+    - ozon.by
+
+- id: oz-by
+  name: OZ.by
+  category: marketplaces
+  priority: medium
+  domains:
+    - oz.by
+
+- id: e-dostavka
+  name: Е-Доставка
+  category: marketplaces
+  priority: medium
+  domains:
+    - e-dostavka.by
+    - edostavka.by
+
+- id: evroopt
+  name: Евроопт
+  category: marketplaces
+  priority: medium
+  domains:
+    - evroopt.by
+
+- id: deal
+  name: Deal.by
+  category: marketplaces
+  priority: medium
+  domains:
+    - deal.by
+
+- id: av-by
+  name: Автобарахолка AV.by
+  category: marketplaces
+  priority: medium
+  domains:
+    - av.by
+
+- id: realt
+  name: Realt.by
+  category: marketplaces
+  priority: medium
+  domains:
+    - realt.by
+
+- id: rabota
+  name: Rabota.by
+  category: marketplaces
+  priority: medium
+  domains:
+    - rabota.by
+
+- id: shop-7745
+  name: 7745.by
+  category: marketplaces
+  priority: low
+  domains:
+    - 7745.by
+
+- id: 5element
+  name: 5 элемент
+  category: marketplaces
+  priority: medium
+  domains:
+    - 5element.by
+
+- id: sila
+  name: Сила
+  category: marketplaces
+  priority: low
+  domains:
+    - sila.by
+
+- id: amd
+  name: AMD.by
+  category: marketplaces
+  priority: low
+  domains:
+    - amd.by

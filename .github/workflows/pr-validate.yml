@@ -1,0 +1,39 @@
+name: PR Validate
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package (dev)
+        run: pip install -e ".[dev]"
+
+      - name: Ruff
+        run: ruff check .
+
+      - name: Pytest
+        run: pytest
+
+      - name: Restore .cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: amnezia-cache-${{ github.run_id }}
+          restore-keys: |
+            amnezia-cache-
+
+      - name: Validate catalog and configs
+        run: amnezia-by validate

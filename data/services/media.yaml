@@ -1,0 +1,63 @@
+- id: belta
+  name: БЕЛТА
+  category: media
+  priority: medium
+  domains:
+    - belta.by
+
+- id: sb
+  name: СБ. Беларусь сегодня
+  category: media
+  priority: medium
+  domains:
+    - sb.by
+
+- id: ont
+  name: ОНТ
+  category: media
+  priority: medium
+  domains:
+    - ont.by
+
+- id: ctv
+  name: СТВ
+  category: media
+  priority: medium
+  domains:
+    - ctv.by
+
+- id: tvr
+  name: Белтелерадиокомпания
+  category: media
+  priority: medium
+  domains:
+    - tvr.by
+
+- id: smartpress
+  name: Smartpress
+  category: media
+  priority: low
+  domains:
+    - smartpress.by
+
+- id: tochka
+  name: Точка
+  category: media
+  priority: low
+  domains:
+    - tochka.by
+
+- id: office-life
+  name: Office Life
+  category: media
+  priority: low
+  pin_cdn_ips: false
+  domains:
+    - office-life.media
+
+- id: myfin
+  name: Myfin
+  category: media
+  priority: medium
+  domains:
+    - myfin.by

@@ -1,0 +1,55 @@
+- id: beltelecom
+  name: Белтелеком
+  category: telecom
+  priority: high
+  domains:
+    - beltelecom.by
+
+- id: mts
+  name: МТС Беларусь
+  category: telecom
+  priority: high
+  domains:
+    - mts.by
+
+- id: a1
+  name: A1 Беларусь
+  category: telecom
+  priority: high
+  domains:
+    - a1.by
+
+- id: life
+  name: life:)
+  category: telecom
+  priority: high
+  domains:
+    - life.com.by
+
+- id: cosmos-telecom
+  name: Космос ТВ
+  category: telecom
+  priority: medium
+  domains:
+    - cosmos-telecom.by
+
+- id: unet
+  name: UNET
+  category: telecom
+  priority: medium
+  domains:
+    - unet.by
+
+- id: hoster
+  name: Hoster.by
+  category: telecom
+  priority: medium
+  domains:
+    - hoster.by
+
+- id: active
+  name: ActiveCloud
+  category: telecom
+  priority: medium
+  domains:
+    - active.by

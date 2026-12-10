@@ -1,0 +1,56 @@
+name: Daily Build
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package (dev)
+        run: pip install -e ".[dev]"
+
+      - name: Restore / save .cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: amnezia-cache-${{ github.run_id }}
+          restore-keys: |
+            amnezia-cache-
+
+      - name: Validate
+        run: amnezia-by validate
+
+      - name: Pytest
+        run: pytest
+
+      - name: Build artifacts
+        run: amnezia-by build
+
+      - name: Publish GitHub Release (tag latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: latest
+          make_latest: true
+          files: |
+            dist/*.json
+            dist/extra/*.txt
+          body: |
+            Automated daily build of AmneziaVPN Belarus split-tunnel lists.
+            Import desktop/iOS JSON via «Адреса из списка НЕ должны использовать VPN».
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

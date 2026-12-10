@@ -1,0 +1,106 @@
+- id: belarusbank
+  name: Беларусбанк
+  category: banks
+  priority: high
+  domains:
+    - belarusbank.by
+    - ibank.belarusbank.by
+  notes: "Государственный банк РБ"
+
+- id: priorbank
+  name: Приорбанк
+  category: banks
+  priority: high
+  domains:
+    - priorbank.by
+
+- id: alfabank
+  name: Альфа-Банк
+  category: banks
+  priority: high
+  domains:
+    - alfabank.by
+
+- id: mtbank
+  name: МТБанк
+  category: banks
+  priority: high
+  domains:
+    - mtbank.by
+
+- id: sber-bank
+  name: Сбер Банк
+  category: banks
+  priority: high
+  domains:
+    - sber-bank.by
+
+- id: vtb
+  name: ВТБ Беларусь
+  category: banks
+  priority: high
+  domains:
+    - vtb.by
+
+- id: belinvestbank
+  name: Белинвестбанк
+  category: banks
+  priority: high
+  domains:
+    - belinvestbank.by
+
+- id: bnb
+  name: БНБ-Банк
+  category: banks
+  priority: medium
+  domains:
+    - bnb.by
+
+- id: dabrabyt
+  name: Банк Дабрабыт
+  category: banks
+  priority: medium
+  domains:
+    - dabrabyt.by
+
+- id: paritetbank
+  name: Паритетбанк
+  category: banks
+  priority: medium
+  domains:
+    - paritetbank.by
+
+- id: belveb
+  name: Банк БелВЭБ
+  category: banks
+  priority: medium
+  domains:
+    - belveb.by
+
+- id: bsb
+  name: БСБ Банк
+  category: banks
+  priority: medium
+  domains:
+    - bsb.by
+
+- id: bepaid
+  name: bePaid
+  category: banks
+  priority: high
+  domains:
+    - bepaid.by
+
+- id: webpay
+  name: WebPay
+  category: banks
+  priority: high
+  domains:
+    - webpay.by
+
+- id: nbrb
+  name: Национальный банк РБ
+  category: banks
+  priority: high
+  domains:
+    - nbrb.by

@@ -1,0 +1,27 @@
+sources:
+  base_by_primary: "https://raw.githubusercontent.com/ipverse/country-ip-blocks/master/country/by/ipv4-aggregated.txt"
+  base_by_fallback: "https://www.ipdeny.com/ipblocks/data/aggregated/by-aggregated.zone"
+  min_base_prefixes: 50
+  iptoasn_v4_u32_url: "https://iptoasn.com/data/ip2asn-v4-u32.tsv.gz"
+  http_timeout_sec: 20
+
+cache:
+  dir: ".cache"
+  dns_cache_file: ".cache/dns_cache.json"
+  iptoasn_file: ".cache/ip2asn-v4-u32.tsv.gz"
+  iptoasn_ttl_hours: 24
+
+dns:
+  resolvers:
+    - "1.1.1.1"
+    - "8.8.8.8"
+    - "9.9.9.9"
+  query_timeout_sec: 3.0
+  concurrency: 20
+  cache_ttl_days_dedicated: 7
+  cache_ttl_days_cdn: 0       # 0 = CDN IP не читаются и не пишутся в dns_cache.json
+  max_ips_per_domain: 4
+
+limits:
+  max_routes: 480
+  strict_limit: false
