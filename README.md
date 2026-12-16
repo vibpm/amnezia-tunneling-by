@@ -2,7 +2,8 @@
 
 [![Daily Build](https://github.com/vibpm/amnezia-tunneling-by/actions/workflows/daily-build.yml/badge.svg)](https://github.com/vibpm/amnezia-tunneling-by/actions/workflows/daily-build.yml)
 [![PR Validate](https://github.com/vibpm/amnezia-tunneling-by/actions/workflows/pr-validate.yml/badge.svg)](https://github.com/vibpm/amnezia-tunneling-by/actions/workflows/pr-validate.yml)
-[![Latest Release](https://img.shields.io/github/release-date/vibpm/amnezia-tunneling-by?label=updated)](https://github.com/vibpm/amnezia-tunneling-by/releases/tag/latest)
+[![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fvibpm%2Famnezia-tunneling-by%2Freleases%2Fdownload%2Flatest%2Fstats.json&query=%24.generated_at_utc&label=updated&color=brightgreen)](https://github.com/vibpm/amnezia-tunneling-by/releases/tag/latest)
+[![Routes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fvibpm%2Famnezia-tunneling-by%2Freleases%2Fdownload%2Flatest%2Fstats.json&query=%24.final_routes&label=routes&suffix=%20%2F%20480&color=blue)](https://github.com/vibpm/amnezia-tunneling-by/releases/download/latest/stats.json)
 
 Автоматически обновляемый, детерминированный список маршрутов для **раздельного туннелирования (split tunneling)** в **AmneziaVPN / AmneziaWG** (а также Xray, sing-box и роутеров): белорусские сайты (`.by`, `.бел`, банки, ЕРИП, госсервисы, маркетплейсы) работают напрямую через вашего провайдера, а весь остальной трафик идёт через VPN.
 
